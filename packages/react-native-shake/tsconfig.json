@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig",
+  "compilerOptions": {
+    "rootDir": ".",
+    "paths": {
+      "react-native-shake": ["./src/index"]
+    }
+  },
+  "include": ["src"]
+}

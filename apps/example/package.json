@@ -1,0 +1,30 @@
+{
+  "name": "react-native-shake-example",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "build:android": "([ -f android/gradlew ] || expo prebuild --platform android --no-install) && cd android && ./gradlew :app:assembleDebug",
+    "build:ios": "([ -f ios/Podfile ] || expo prebuild --platform ios --no-install) && cd ios && pod install && xcodebuild -workspace ReactNativeShakeExample.xcworkspace -scheme ReactNativeShakeExample -configuration Debug -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO build",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint ."
+  },
+  "dependencies": {
+    "expo": "^58.0.17",
+    "expo-status-bar": "~58.0.4",
+    "react": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-shake": "workspace:*"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "expo-dev-client": "~58.0.14",
+    "oxlint": "^1.89.0",
+    "react-native-builder-bob": "^0.43.0",
+    "react-native-monorepo-config": "^0.4.0",
+    "typescript": "^5.8.3"
+  }
+}
