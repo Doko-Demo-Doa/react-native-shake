@@ -1,5 +1,5 @@
 # Workflow label
-name: Build and publish to NPM
+name: Build and publish react-native lib to NPM
 
 on:
   push:
@@ -12,10 +12,10 @@ permissions:
 
 jobs:
   publish:
-    name: Publish to NPM
+    name: Publish to NPM (react-native-shake)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: 24

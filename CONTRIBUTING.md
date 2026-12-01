@@ -11,7 +11,7 @@ This project is a monorepo managed using [pnpm workspaces](https://pnpm.io/works
 - The publishable library in `packages/react-native-shake/`.
 - An example app in `apps/example/`.
 
-The root `Package.swift` retains the repository-level SwiftPM entry point; the library also contains a manifest for the published package. Keep both manifests aligned when changing SwiftPM settings.
+The library's `Package.swift` supports React Native's SwiftPM integration.
 
 To get started with the project, run `pnpm install` in the root directory to install the required dependencies for each package:
 
