@@ -1,180 +1,31 @@
 {
-  "name": "react-native-shake",
-  "version": "6.11.1",
-  "description": "React Native shake event detector",
-  "source": "./src/index.tsx",
-  "main": "./lib/commonjs/index.js",
-  "module": "./lib/module/index.js",
-  "types": "./lib/typescript/module/src/index.d.ts",
-  "exports": {
-    ".": {
-      "import": {
-        "types": "./lib/typescript/module/src/index.d.ts",
-        "default": "./lib/module/index.js"
-      },
-      "require": {
-        "types": "./lib/typescript/commonjs/src/index.d.ts",
-        "default": "./lib/commonjs/index.js"
-      }
-    },
-    "./types": "./lib/typescript/module/src/index.d.ts",
-    "./package.json": "./package.json"
-  },
-  "files": [
-    "src",
-    "lib",
-    "android",
-    "ios",
-    "cpp",
-    "*.podspec",
-    "!ios/build",
-    "!android/build",
-    "!android/gradle",
-    "!android/gradlew",
-    "!android/gradlew.bat",
-    "!android/local.properties",
-    "!**/__tests__",
-    "!**/__fixtures__",
-    "!**/__mocks__",
-    "!**/.*",
-    "Package.swift",
-    "spm-headers"
-  ],
+  "name": "react-native-shake-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
+    "build": "turbo run build",
+    "build:android": "turbo run build:android",
+    "build:ios": "turbo run build:ios",
     "example": "pnpm --filter react-native-shake-example",
-    "test": "jest",
-    "typecheck": "tsc",
-    "lint": "oxlint",
-    "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
-    "prepare": "bob build",
-    "release": "release-it",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "clean": "del-cli packages/react-native-shake/android/build apps/example/android/build apps/example/android/app/build apps/example/ios/build packages/react-native-shake/lib",
+    "release": "pnpm --filter react-native-shake release",
     "format": "oxfmt \"**/*.{js,ts,tsx}\"",
     "format:check": "oxfmt --check \"**/*.{js,ts,tsx}\""
-  },
-  "keywords": [
-    "react-native",
-    "ios",
-    "android"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Doko-Demo-Doa/react-native-shake.git"
-  },
-  "author": "Quan Pham <doraemonfanclub@gmail.com> (https://github.com/Doko-Demo-Doa)",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/Doko-Demo-Doa/react-native-shake/issues"
-  },
-  "homepage": "https://github.com/Doko-Demo-Doa/react-native-shake#readme",
-  "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
   },
   "devDependencies": {
     "@commitlint/config-conventional": "^21.2.0",
     "@evilmartians/lefthook": "^2.1.4",
-    "@react-native-community/cli": "20.1.3",
-    "@react-native/jest-preset": "0.88.0",
-    "@release-it/conventional-changelog": "^10.0.6",
-    "@types/jest": "^30.0.0",
-    "@types/react": "^19.0.0",
     "commitlint": "^21.2.1",
     "del-cli": "^7.0.0",
-    "jest": "^30.5.2",
     "oxfmt": "^0.74.0",
     "oxlint": "^1.89.0",
-    "react": "19.3.0",
-    "react-native": "0.88.0",
-    "react-native-builder-bob": "^0.41.0",
-    "release-it": "^19.2.4",
     "turbo": "^2.8.20",
     "typescript": "^5.8.3"
   },
-  "peerDependencies": {
-    "react": "*",
-    "react-native": "*"
-  },
-  "packageManager": "pnpm@12.23.0",
-  "jest": {
-    "preset": "@react-native/jest-preset",
-    "transform": {
-      "^.+\\.(js|jsx|ts|tsx)$": "babel-jest"
-    },
-    "transformIgnorePatterns": [],
-    "modulePathIgnorePatterns": [
-      "<rootDir>/example/node_modules",
-      "<rootDir>/lib/"
-    ]
-  },
   "commitlint": {
-    "extends": [
-      "@commitlint/config-conventional"
-    ]
-  },
-  "release-it": {
-    "git": {
-      "commitMessage": "chore: release ${version}",
-      "tagName": "v${version}"
-    },
-    "npm": {
-      "publish": true
-    },
-    "github": {
-      "release": true
-    },
-    "plugins": {
-      "@release-it/conventional-changelog": {
-        "preset": "angular"
-      }
-    }
-  },
-  "react-native-builder-bob": {
-    "source": "src",
-    "output": "lib",
-    "targets": [
-      "codegen",
-      [
-        "commonjs",
-        {
-          "esm": true
-        }
-      ],
-      [
-        "module",
-        {
-          "esm": true
-        }
-      ],
-      [
-        "typescript",
-        {
-          "project": "tsconfig.build.json"
-        }
-      ]
-    ]
-  },
-  "codegenConfig": {
-    "name": "RNShakeSpec",
-    "type": "modules",
-    "jsSrcsDir": "src",
-    "outputDir": {
-      "ios": "ios/generated",
-      "android": "android/generated"
-    },
-    "ios": {
-      "modulesProvider": {
-        "RNShake": "RNShake"
-      }
-    },
-    "android": {
-      "javaPackageName": "com.shake"
-    }
-  },
-  "create-react-native-library": {
-    "type": "module-mixed",
-    "languages": "kotlin-objc",
-    "version": "0.48.3"
-  },
-  "swiftpmConfig": {
-    "name": "RNShake"
+    "extends": ["@commitlint/config-conventional"]
   }
 }

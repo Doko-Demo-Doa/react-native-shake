@@ -7,5 +7,5 @@
   "rules": {
     "react/react-in-jsx-scope": "off"
   },
-  "ignorePatterns": ["node_modules/", "lib/", "example/android/", "example/ios/"]
+  "ignorePatterns": ["node_modules/", "lib/", "apps/example/android/", "apps/example/ios/"]
 }

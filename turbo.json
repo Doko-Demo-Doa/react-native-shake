@@ -1,37 +1,29 @@
 {
   "$schema": "https://turbo.build/schema.json",
   "envMode": "loose",
+  "globalDependencies": ["tsconfig.json", ".oxlintrc.json"],
   "tasks": {
-    "build:android": {
-      "env": ["ORG_GRADLE_PROJECT_newArchEnabled"],
-      "inputs": [
-        "package.json",
-        "android",
-        "!android/build",
-        "src/*.ts",
-        "src/*.tsx",
-        "example/package.json",
-        "example/android",
-        "!example/android/.gradle",
-        "!example/android/build",
-        "!example/android/app/build"
-      ],
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["lib/**", "android/generated/**", "ios/generated/**"]
+    },
+    "test": {
+      "outputs": ["coverage/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
       "outputs": []
     },
-    "build:ios": {
-      "env": ["RCT_NEW_ARCH_ENABLED"],
-      "inputs": [
-        "package.json",
-        "*.podspec",
-        "ios",
-        "src/*.ts",
-        "src/*.tsx",
-        "example/package.json",
-        "example/ios",
-        "!example/ios/build",
-        "!example/ios/Pods"
-      ],
+    "lint": {
       "outputs": []
+    },
+    "build:android": {
+      "dependsOn": ["^build"],
+      "cache": false
+    },
+    "build:ios": {
+      "dependsOn": ["^build"],
+      "cache": false
     }
   }
 }

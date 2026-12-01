@@ -181,7 +181,7 @@ const subscription: EmitterSubscription = RNShake.addListener(() => {
 
 ## Contributing
 
-See the [contributing guide](CONTRIBUTING.md) to learn how to contribute to the repository and the development workflow.
+See the [contributing guide](https://github.com/Doko-Demo-Doa/react-native-shake/blob/main/CONTRIBUTING.md) to learn how to contribute to the repository and the development workflow.
 
 ---
 

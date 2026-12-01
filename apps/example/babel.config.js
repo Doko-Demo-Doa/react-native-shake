@@ -1,7 +1,7 @@
 const path = require('path');
-const pkg = require('../package.json');
+const pkg = require('../../packages/react-native-shake/package.json');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '../../packages/react-native-shake');
 const src = path.join(root, pkg.source ?? 'src');
 
 module.exports = function (api) {

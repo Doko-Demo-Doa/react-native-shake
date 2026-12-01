@@ -1,5 +1,6 @@
 packages:
-  - example
+  - apps/*
+  - packages/*
 
 allowBuilds:
   '@evilmartians/lefthook': true

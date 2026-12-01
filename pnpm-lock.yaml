@@ -216,6 +216,64 @@ importers:
       '@evilmartians/lefthook':
         specifier: ^2.1.4
         version: 2.2.4
+      commitlint:
+        specifier: ^21.2.1
+        version: 21.2.4(conventional-commits-parser@7.1.4)(typescript@5.9.3)
+      del-cli:
+        specifier: ^7.0.0
+        version: 7.0.0
+      oxfmt:
+        specifier: ^0.74.0
+        version: 0.74.0
+      oxlint:
+        specifier: ^1.89.0
+        version: 1.95.0
+      turbo:
+        specifier: ^2.8.20
+        version: 2.11.13
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  apps/example:
+    dependencies:
+      expo:
+        specifier: ^58.0.17
+        version: 58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3)
+      expo-status-bar:
+        specifier: ~58.0.4
+        version: 58.0.5(expo@58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
+      react:
+        specifier: 19.3.0
+        version: 19.3.0
+      react-native:
+        specifier: 0.88.0
+        version: 0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1)
+      react-native-shake:
+        specifier: workspace:*
+        version: link:../../packages/react-native-shake
+    devDependencies:
+      '@types/react':
+        specifier: ^18.2.44
+        version: 18.3.32
+      expo-dev-client:
+        specifier: ~58.0.14
+        version: 58.0.21(expo@58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))
+      oxlint:
+        specifier: ^1.89.0
+        version: 1.95.0
+      react-native-builder-bob:
+        specifier: ^0.43.0
+        version: 0.43.2(supports-color@8.1.1)
+      react-native-monorepo-config:
+        specifier: ^0.4.0
+        version: 0.4.0
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  packages/react-native-shake:
+    devDependencies:
       '@react-native-community/cli':
         specifier: 20.1.3
         version: 20.1.3(supports-color@8.1.1)(typescript@5.9.3)
@@ -231,18 +289,9 @@ importers:
       '@types/react':
         specifier: ^18.2.44
         version: 18.3.32
-      commitlint:
-        specifier: ^21.2.1
-        version: 21.2.4(typescript@5.9.3)
-      del-cli:
-        specifier: ^7.0.0
-        version: 7.0.0
       jest:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@26.6.11)(supports-color@8.1.1)
-      oxfmt:
-        specifier: ^0.74.0
-        version: 0.74.0
       oxlint:
         specifier: ^1.89.0
         version: 1.95.0
@@ -258,37 +307,9 @@ importers:
       release-it:
         specifier: ^19.2.4
         version: 19.2.4(@types/node@26.6.11)(supports-color@8.1.1)
-      turbo:
-        specifier: ^2.8.20
-        version: 2.11.13
       typescript:
         specifier: ^5.8.3
         version: 5.9.3
-
-  example:
-    dependencies:
-      expo:
-        specifier: ^58.0.17
-        version: 58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3)
-      expo-status-bar:
-        specifier: ~58.0.4
-        version: 58.0.5(expo@58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)
-      react:
-        specifier: 19.3.0
-        version: 19.3.0
-      react-native:
-        specifier: 0.88.0
-        version: 0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1)
-    devDependencies:
-      expo-dev-client:
-        specifier: ~58.0.14
-        version: 58.0.21(expo@58.0.26(@babel/core@7.29.13(supports-color@8.1.1))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))(react@19.3.0)(supports-color@8.1.1)(typescript@5.9.3))(react-native@0.88.0(@babel/core@7.29.13(supports-color@8.1.1))(@react-native-community/cli@20.1.3(supports-color@8.1.1)(typescript@5.9.3))(@types/react@18.3.32)(react@19.3.0)(supports-color@8.1.1))
-      react-native-builder-bob:
-        specifier: ^0.43.0
-        version: 0.43.2(supports-color@8.1.1)
-      react-native-monorepo-config:
-        specifier: ^0.4.0
-        version: 0.4.0
 
 packages:
 
@@ -6409,13 +6430,13 @@ snapshots:
 
   '@bcoe/v8-coverage@0.2.3': {}
 
-  '@commitlint/cli@21.2.4(typescript@5.9.3)':
+  '@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@5.9.3)':
     dependencies:
       '@commitlint/config-conventional': 21.2.4
       '@commitlint/format': 21.2.3
       '@commitlint/lint': 21.2.4
       '@commitlint/load': 21.2.4(typescript@5.9.3)
-      '@commitlint/read': 21.2.3
+      '@commitlint/read': 21.2.3(conventional-commits-parser@7.1.4)
       '@commitlint/types': 21.2.3
       tinyexec: 1.4.0
       yargs: 18.2.0
@@ -6480,11 +6501,11 @@ snapshots:
       conventional-changelog-angular: 9.4.0
       conventional-commits-parser: 7.1.4
 
-  '@commitlint/read@21.2.3':
+  '@commitlint/read@21.2.3(conventional-commits-parser@7.1.4)':
     dependencies:
       '@commitlint/top-level': 21.2.0
       '@commitlint/types': 21.2.3
-      '@conventional-changelog/git-client': 3.2.0
+      '@conventional-changelog/git-client': 3.2.0(conventional-commits-parser@7.1.4)
       tinyexec: 1.4.0
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -6525,11 +6546,13 @@ snapshots:
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.4.0
 
-  '@conventional-changelog/git-client@3.2.0':
+  '@conventional-changelog/git-client@3.2.0(conventional-commits-parser@7.1.4)':
     dependencies:
       '@simple-libs/child-process-utils': 2.0.0
       '@simple-libs/stream-utils': 2.0.0
       verkit: 0.5.0
+    optionalDependencies:
+      conventional-commits-parser: 7.1.4
 
   '@conventional-changelog/template@1.4.1': {}
 
@@ -8557,9 +8580,9 @@ snapshots:
 
   commander@9.5.0: {}
 
-  commitlint@21.2.4(typescript@5.9.3):
+  commitlint@21.2.4(conventional-commits-parser@7.1.4)(typescript@5.9.3):
     dependencies:
-      '@commitlint/cli': 21.2.4(typescript@5.9.3)
+      '@commitlint/cli': 21.2.4(conventional-commits-parser@7.1.4)(typescript@5.9.3)
       '@commitlint/types': 21.2.3
     transitivePeerDependencies:
       - conventional-commits-filter

@@ -9,7 +9,7 @@ pre-commit:
       run: npx oxfmt --check {staged_files}
     types:
       glob: "*.{js,ts, jsx, tsx}"
-      run: npx tsc
+      run: pnpm typecheck
 commit-msg:
   parallel: true
   commands:
