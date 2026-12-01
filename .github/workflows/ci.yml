@@ -64,7 +64,7 @@ jobs:
   build-ios:
     runs-on: macos-latest
     env:
-      XCODE_VERSION: 27
+      XCODE_VERSION: 26
       RCT_USE_RN_DEP: 1
       RCT_USE_PREBUILT_RNCORE: 1
     steps:
